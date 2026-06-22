@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Information{
+    background-color: pink;
+    border: 10px solid #ff00d4d3;
+    line-height: 50px;
+}
+
+/* .Information hr{
+    color: rgb(0, 0, 0);
+    border: 50px;
+} */
+
+.info{
+    background-color: pink;
+    border: 10px solid #ff00d4d3;
+    line-height: 50px;
+}
